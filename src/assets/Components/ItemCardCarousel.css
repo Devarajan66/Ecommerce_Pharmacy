@@ -1,0 +1,19 @@
+.slick-prev,
+.slick-next {
+  display: block !important;
+  z-index: 10; /* Higher z-index to stay on top of slides */
+  opacity: 1 !important;
+  background-color: rgb(209, 209, 209);
+  height: 55px;
+  width: 35px;
+  transition: none !important;
+  margin: 20px;
+}
+
+/* Optional: make sure arrows are visible even on hover-based designs */
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+  opacity: 1 !important;
+  font-size: 20px;
+}

@@ -1,0 +1,8 @@
+.accordion-button:not(.collapsed) {
+    background-color: #000000; /* Custom color when open */
+    color: white; /* Optional: change text color */
+  }
+  
+  .accordion-button {
+    transition: background-color 0.3s ease;
+  }

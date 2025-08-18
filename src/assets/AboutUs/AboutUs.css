@@ -1,0 +1,7 @@
+.back1{
+    background-color: transparent; /* White with transparency */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    background-color: rgba(224, 255, 165, 0.2); /* Optional semi-transparency */
+    backdrop-filter: blur(10px);
+}

@@ -1,0 +1,121 @@
+.login-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 520px;
+  padding: 2rem;
+  background-color: transparent; /* White with transparency */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background-color: rgba(116, 119, 116, 0.2); /* Optional semi-transparency */
+  backdrop-filter: blur(10px);
+}
+
+.lg1{
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+div {
+  position: relative;
+}
+  
+  .login-box {
+    background: transparent;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    width: 450px;
+  }
+  
+  .login-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+  }
+  
+  .input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .input-group label {
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  
+  .input-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .password-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .password-row input {
+    flex: 1;
+  }
+  
+  .show-btn {
+    padding: 8px 12px;
+    border: none;
+    background-color: #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .show-btn:hover {
+    background-color: #ccc;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #83ac88;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .submit-btn:hover {
+    background-color: #c5d39e;
+  }
+  
+  .form-footer {
+    margin-top: 15px;
+    text-align: center;
+  }
+  
+  .form-footer p {
+    margin: 8px 0;
+  }
+  
+  .forgot-link {
+    display: block;
+    margin-top: 8px;
+    color: #c5d39e;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  .forgot-link:hover {
+    text-decoration: underline;
+  }
+  .tg1{
+    color: #c5d39e;
+  }
+  
